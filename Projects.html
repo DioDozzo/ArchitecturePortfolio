@@ -1,0 +1,511 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title> M.Arch </title>
+    <link rel="icon" href="icon.png">
+    <link href="styleP2.css" rel="stylesheet" type="text/css">
+    
+
+    <style>
+    @import url('https://fonts.googleapis.com/css2?family=Nunito&family=Open+Sans:wght@300&display=swap');
+    </style>
+
+</head>
+<body>
+
+  <div id="wrapper">
+
+<nav>
+    <a class="logo" href="index.html">
+    <h2 class="logo">M.Arch</h2>
+    </a>
+
+    <input type="checkbox" id="check">
+    <label for="check" class="show-checkbtn">
+      <div class="menuIcon"></div>
+      <div class="menuIcon"></div>
+      <div class="menuIcon"></div>  
+    </label>
+
+    <ul>
+      <li> <a href="index.html">Home</a> </li>
+      <li> <a href="Projects.html" class="active">Projekti</a> </li>
+      <li> <a href="About.html">O meni</a> </li>
+      <label for="check" class="hide-checkbtn">
+        <div class="menuIcon1"></div>
+        <div class="menuIcon2"></div>
+        <div class="menuIcon3"></div>  
+      </label>
+    </ul>
+
+</nav><!-- manu -->
+
+
+<div id="main">
+
+
+<div id="buttons">
+  <button class="alphabeticbutton btn1 active1" onclick="removeActiveL(); alphabeticalBtn();">PO ABECEDI</button>
+  <button class="cronologicalbutton btn1" onclick="removeActiveL(); cronologicalBtn();">KRONOLOŠKO</button>
+</div>  
+
+
+<div id="container-inputs1">
+  <div id="abcAP"class="abc">
+    a b c č 
+    <button class="btnLetters" onclick="Dpressed()">d</button>
+    e f g 
+    <button class="btnLetters" onclick="Hpressed()">h</button>
+    i j k l 
+    <button class="btnLetters" onclick="Mpressed()">m</button>
+    n o
+    <button class="btnLetters" onclick="Ppressed()">p</button>
+    r
+    <button class="btnLetters" onclick="Spressed()">s</button>
+    š t u v z ž
+  </div>
+
+  <div class="flexbox">
+
+      <div id="cont-AP1" class="left">
+        <a href="projects/Dvorec/Dvorec.html">
+          <input type="image" src="projects/Dvorec/Dvorec1.png" id="AP1"/>
+
+          <div class="animation-up animation-down">
+            <h3 class="Name"> Dvorec </h3>
+          </div>
+        </a>
+      </div>
+
+      <div id="cont-AP2" class="right">
+        <a href="projects/Hiža/Hiža.html">
+          <input type="image" src="projects/Hiža/Hiža1.png" id="AP2"/>
+
+          <div class="animation-up animation-down">
+            <h3 class="Name"> Hiža za Harryja Bertoio </h3>
+          </div>
+        </a>
+      </div>
+
+
+      <div id="cont-AP3" class="left1">
+        <a href="projects/Hotel Bellevue/Hotel.html">
+          <input type="image" src="projects/Hotel Bellevue/HOTEL-BELLEVUE.bmp" id="AP3"/>
+          
+          <div class="animation-up animation-down">
+            <h3 class="Name">Hotel Bellevue </h3>
+          </div>
+        </a>
+      </div>
+
+
+      <div id="cont-AP4" class="right1">
+        <a href="projects/med opecnimi zidovi/Med.html">           
+        <input type="image" src="projects/med opecnimi zidovi/Plakat_1.png" id="AP4"/>
+        <div class="animation-up animation-down">
+          <h3 class="Name"> Med opecnimi zidovi </h3>
+        </div>
+      </a>
+    </div>
+    
+    
+    <div id="cont-AP5" class="left2">
+      <a href="projects/minsko polje/Minsko.html">   
+        <input type="image" src="projects/minsko polje/A3_Print.bmp" id="AP5"/>
+        
+        <div class="animation-up animation-down">
+          <h3 class="Name"> Minsko polje spomenik </h3>
+        </div>
+      </a>
+    </div>
+    
+    
+    <div id="cont-AP6" class="right2">
+      <a href="projects/Plasti časa/Plasti.html">   
+        <input type="image" src="projects/Plasti časa/Plakat1.bmp" id="AP6"/>
+
+        <div class="animation-up animation-down">
+          <h3 class="Name"> Plasti časa </h3>
+        </div>
+      </a>
+    </div>
+
+
+      <div id="cont-AP7" class="left3">
+        <a href="projects/spomen park/Park.html">   
+          <input type="image" src="projects/spomen park/PLAKAT1.bmp" id="AP7"/>
+
+          <div class="animation-up animation-down">
+            <h3 class="Name"> Spomen park </h3>
+          </div>
+          </a>
+      </div>
+
+
+
+  </div><!-- flexbox -->
+</div><!-- container-inputs1 -->
+
+
+
+
+<div id="container-inputs2">
+  <div id="dateCP" class="abc">
+    <button class="btnDates" onclick="pressed15()">2015</button>
+    <button class="btnDates"  onclick="pressed16()">2016</button>
+    2017 
+    <button class="btnDates"  onclick="pressed18()">2018</button>
+    <button class="btnDates"  onclick="pressed19()">2019</button>
+   2020
+   2021
+  </div>
+  
+  <div class="flexbox">
+
+      <div id="cont-CP1" class="right">
+        <a href="projects/Hiža/Hiža.html">
+          <input type="image" src="projects/Hiža/Hiža1.png" id="CP1"/>
+          
+          <div class="animation-up1 animation-down1">
+            <h3 class="Name"> Hiža za Harryja Bertoio</h3>
+            <h3 class="Year">  2015  </h3> 
+          </div>
+        
+        </a>
+      </div>
+
+
+      <div id="cont-CP2" class="left">
+        <a href="projects/Dvorec/Dvorec.html">
+          <input type="image" src="projects/Dvorec/Dvorec1.png" id="CP2"/>
+          
+            <div class="animation-up1 animation-down1">
+              <h3 class="Name"> Dvorec </h3>
+              <h3 class="Year"> 2016  </h3>
+            </div>
+        </a>
+      </div>
+
+
+      <div id="cont-CP3" class="right1">
+        <a href="projects/spomen park/Park.html">   
+          <input type="image" src="projects/spomen park/PLAKAT1.bmp" id="CP3"/>
+
+          <div class="animation-up1 animation-down1">
+            <h3 class="Name"> Spomen park </h3>
+            <h3 class="Year"> 2018  </h3>
+          </div>
+        </a>
+      </div>
+
+
+      <div id="cont-CP4" class="left1">
+        <a href="projects/Hotel Bellevue/Hotel.html">
+          <input type="image" src="projects/Hotel Bellevue/HOTEL-BELLEVUE.bmp" id="CP4"/>
+
+          <div class="animation-up1 animation-down1">
+            <h3 class="Name">Hotel Bellevue </h3>
+            <h3 class="Year"> 2018  </h3>
+          </div>
+        </a>
+      </div>    
+    
+    
+      <div id="cont-CP5" class="right2">
+        <a href="projects/med opecnimi zidovi/Med.html">   
+          <input type="image" src="projects/med opecnimi zidovi/Plakat_1.png" id="CP5"/>
+
+          <div class="animation-up1 animation-down1">
+            <h3 class="Name"> Med opecnimi zidovi </h3>
+            <h3 class="Year"> 2018  </h3>
+          </div>
+        </a>
+      </div>
+
+
+      <div id="cont-CP6" class="left2">
+        <a href="projects/Plasti časa/Plasti.html">   
+          <input type="image" src="projects/Plasti časa/Plakat1.bmp" id="CP6"/>
+
+          <div class="animation-up1 animation-down1">
+            <h3 class="Name"> Plasti časa </h3>
+            <h3 class="Year"> 2019  </h3>
+          </div>
+        </a>
+      </div>
+
+
+      <div id="cont-CP7" class="right3">
+        <a href="projects/područje minsko polje/Minsko.html">   
+          <input type="image" src="projects/minsko polje/A1_Print.bmp" id="CP7"/>
+
+          <div class="animation-up1 animation-down1">
+            <h3 class="Name"> Minsko polje spomenik </h3>
+            <h3 class="Year"> 2019  </h3>
+          </div>
+        </a>
+      </div>
+
+
+
+  </div><!-- flexbox -->
+</div><!-- container-inputs2 -->
+
+
+
+<div id="footer">
+
+  <div class="footer-left">
+    &copy; 2021 Tina Zonta
+  </div><!-- footer-left -->
+
+  
+<div class="footer-right">
+  
+  <div class="socials">
+    <div class="insta">
+        <a id="insta-nohover" target="_blank" href="https://www.instagram.com/mateozonta/?hl=it">
+          <?xml version="1.0" encoding="iso-8859-1"?>
+          <!-- Generator: Adobe Illustrator 16.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+          <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+          <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+          width="169.063px" height="169.063px" viewBox="0 0 169.063 169.063" style="enable-background:new 0 0 169.063 169.063;"
+          xml:space="preserve">
+        <g>
+          <path d="M122.406,0H46.654C20.929,0,0,20.93,0,46.655v75.752c0,25.726,20.929,46.655,46.654,46.655h75.752
+            c25.727,0,46.656-20.93,46.656-46.655V46.655C169.063,20.93,148.133,0,122.406,0z M154.063,122.407
+            c0,17.455-14.201,31.655-31.656,31.655H46.654C29.2,154.063,15,139.862,15,122.407V46.655C15,29.201,29.2,15,46.654,15h75.752
+            c17.455,0,31.656,14.201,31.656,31.655V122.407z"/>
+          <path d="M84.531,40.97c-24.021,0-43.563,19.542-43.563,43.563c0,24.02,19.542,43.561,43.563,43.561s43.563-19.541,43.563-43.561
+          C128.094,60.512,108.552,40.97,84.531,40.97z M84.531,113.093c-15.749,0-28.563-12.812-28.563-28.561
+          c0-15.75,12.813-28.563,28.563-28.563s28.563,12.813,28.563,28.563C113.094,100.281,100.28,113.093,84.531,113.093z"/>
+          <path d="M129.921,28.251c-2.89,0-5.729,1.17-7.77,3.22c-2.051,2.04-3.23,4.88-3.23,7.78c0,2.891,1.18,5.73,3.23,7.78
+          c2.04,2.04,4.88,3.22,7.77,3.22c2.9,0,5.73-1.18,7.78-3.22c2.05-2.05,3.22-4.89,3.22-7.78c0-2.9-1.17-5.74-3.22-7.78
+          C135.661,29.421,132.821,28.251,129.921,28.251z"/>
+        </g>
+        <g>
+        </g>
+        <g>
+        </g>
+        <g>
+        </g>
+        <g>
+        </g>
+        <g>
+        </g>
+        <g>
+        </g>
+        <g>
+        </g>
+        <g>
+        </g>
+        <g>
+        </g>
+        <g>
+        </g>
+        <g>
+        </g>
+        <g>
+        </g>
+        <g>
+        </g>
+        <g>
+        </g>
+        <g>
+        </g>
+      </svg>
+      
+        </a>
+    </div>
+    
+    <a class="facebook" target="_blank" href="https://www.facebook.com/mateozonta">
+        <h1>f</h1>
+    </a>
+
+    <a class="linkedin" target="_blank" href="https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwi0-caZvdbwAhVRr4sKHYYQA4gQFjAAegQIBxAD&url=https%3A%2F%2Fhr.linkedin.com%2Fin%2Fmateozonta&usg=AOvVaw2DJsPtOwptzaF5-xR1JO9d">
+      <h1>in</h1>
+    </a>
+
+    <br>
+    
+    <a href="About.html"> 
+      mateozonta@gmail.com
+    </a>
+  </div><!-- socials -->
+
+  <img src="thisIsMe.jpg"/>
+
+</div><!-- fotter-right -->
+
+
+</div><!-- footer -->
+
+</div><!-- main -->
+
+
+
+
+  </div> <!-- wrapper -->
+
+
+<script>
+
+
+  
+  
+  document.documentElement.setAttribute("cronophoto", "dontShow");
+  
+function alphabeticalBtn(){
+  document.documentElement.setAttribute("cronophoto", "dontShow");
+  document.documentElement.setAttribute("alphaphoto", "show");
+  document.documentElement.setAttribute("letterD", "show");
+  document.documentElement.setAttribute("letterH", "show");
+  document.documentElement.setAttribute("letterM", "show");
+  document.documentElement.setAttribute("letterP", "show");
+  document.documentElement.setAttribute("letterS", "show");
+}
+function removeActiveL(){
+    var el = document.querySelector('.activeL');  
+    // Check if the element exists to avoid a null syntax error on the removal
+    if(el) {
+      el.classList.remove('activeL');
+    }
+}
+
+
+
+  function Dpressed() {
+    document.documentElement.setAttribute("letterD", "show");
+    document.documentElement.setAttribute("letterH", "dontShow");
+    document.documentElement.setAttribute("letterM", "dontShow");
+    document.documentElement.setAttribute("letterP", "dontShow");
+    document.documentElement.setAttribute("letterS", "dontShow");
+  }
+  function Hpressed() {
+    document.documentElement.setAttribute("letterD", "dontShow");
+    document.documentElement.setAttribute("letterH", "show");
+    document.documentElement.setAttribute("letterM", "dontShow");
+    document.documentElement.setAttribute("letterP", "dontShow");
+    document.documentElement.setAttribute("letterS", "dontShow");
+  }
+  function Mpressed() {
+    document.documentElement.setAttribute("letterD", "dontShow");
+    document.documentElement.setAttribute("letterH", "dontShow");
+    document.documentElement.setAttribute("letterM", "show");
+    document.documentElement.setAttribute("letterP", "dontShow");
+    document.documentElement.setAttribute("letterS", "dontShow");
+  }
+  function Ppressed() {
+    document.documentElement.setAttribute("letterD", "dontShow");
+    document.documentElement.setAttribute("letterH", "dontShow");
+    document.documentElement.setAttribute("letterM", "dontShow");
+    document.documentElement.setAttribute("letterP", "show");
+    document.documentElement.setAttribute("letterS", "dontShow");
+  }
+  function Spressed() {
+    document.documentElement.setAttribute("letterD", "dontShow");
+    document.documentElement.setAttribute("letterH", "dontShow");
+    document.documentElement.setAttribute("letterM", "dontShow");
+    document.documentElement.setAttribute("letterP", "dontShow");
+    document.documentElement.setAttribute("letterS", "show");
+  }
+
+
+
+
+function cronologicalBtn(){
+  document.documentElement.setAttribute("cronophoto", "show");
+  document.documentElement.setAttribute("alphaphoto", "dontShow");
+  document.documentElement.setAttribute("year15", "show");
+  document.documentElement.setAttribute("year16", "show");
+  document.documentElement.setAttribute("year18", "show");
+  document.documentElement.setAttribute("year19", "show");
+}
+
+  function pressed15(){
+    document.documentElement.setAttribute("year15", "show");
+    document.documentElement.setAttribute("year16", "dontShow");
+    document.documentElement.setAttribute("year18", "dontShow");
+    document.documentElement.setAttribute("year19", "dontShow");
+  }
+  function pressed16(){
+    document.documentElement.setAttribute("year15", "dontShow");
+    document.documentElement.setAttribute("year16", "show");
+    document.documentElement.setAttribute("year18", "dontShow");
+    document.documentElement.setAttribute("year19", "dontShow");
+  }
+  function pressed18(){
+    document.documentElement.setAttribute("year15", "dontShow");
+    document.documentElement.setAttribute("year16", "dontShow");
+    document.documentElement.setAttribute("year18", "show");
+    document.documentElement.setAttribute("year19", "dontShow");
+  }
+  function pressed19(){
+    document.documentElement.setAttribute("year15", "dontShow");
+    document.documentElement.setAttribute("year16", "dontShow");
+    document.documentElement.setAttribute("year18", "dontShow");
+    document.documentElement.setAttribute("year19", "show");
+  }
+
+
+
+
+
+
+// BUTTONS ACTIVE
+var btnContainer = document.getElementById("buttons");
+var btns1 = btnContainer.getElementsByClassName("btn1");
+
+// Loop through the buttons and add the active class to the current/clicked button
+for (var i = 0; i < btns1.length; i++) {
+  btns1[i].addEventListener("click", function() {
+    var current = document.getElementsByClassName("active1");
+
+    // If there's no active class
+    if (current.length > 0) {
+      current[0].className = current[0].className.replace(" active1", "");
+    }
+
+    // Add the active class to the current/clicked button
+    this.className += " active1";
+  });
+} 
+// BUTTONS ACTIVE
+
+var header = document.getElementById("abcAP");
+var btnsLet = header.getElementsByClassName("btnLetters");
+for (var i = 0; i < btnsLet.length; i++) {
+  btnsLet[i].addEventListener("click", function() {
+  var current = document.getElementsByClassName("activeL");
+
+  if (current.length > 0) { 
+    current[0].className = current[0].className.replace(" activeL", "");
+  }
+
+  this.className += " activeL";
+  });
+}
+var header = document.getElementById("dateCP");
+var btnsDat = header.getElementsByClassName("btnDates");
+for (var i = 0; i < btnsDat.length; i++) {
+  btnsDat[i].addEventListener("click", function() {
+  var current = document.getElementsByClassName("activeL");
+
+  if (current.length > 0) { 
+    current[0].className = current[0].className.replace(" activeL", "");
+  }
+
+  this.className += " activeL";
+  });
+
+  
+
+}
+ 
+
+</script>
+
+</body>
+</html>

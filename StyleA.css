@@ -1,0 +1,401 @@
+body {
+  font-size: 1rem; 
+  font-family: 'Nunito', sans-serif;
+  background-image: url(back2.jpeg);
+  background-position: center;
+  background-size: cover;
+
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing:border-box;
+}
+:root {
+  --background: #333 ;
+  --menu-active-link: #4A7C59;
+  --menu-hover-links: #ddd;
+  --logo: #ddd;
+  --menu-background: rgb(51, 51, 51, 0.8);
+  --menu-text: #ddd;
+  --menu-hmb: #ccc;
+  --text-a: #dd333d;
+  --cont-A: #F06543;
+  --about-me: rgb(190, 190, 190, 0.5);
+  --back-email: rgb(190, 190, 190, 0.7);
+  --auto-: 100vh;
+  --footer-links: #212121;
+  --footer-links-hover: #4A7C59;
+}
+a {
+  text-decoration: none;
+  user-select: none; 
+}
+#wrapper {
+  width: 100%;
+}
+
+
+
+/* MENU */
+nav {
+  float:left;
+  width:15%;
+  height: var(--auto-);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: var(--menu-background);
+}
+  nav .logo{
+    float: left;
+    color: var(--logo);
+    font-size: 35px;
+    line-height: 80px;
+    font-weight: bold;
+  }
+  nav ul{
+    margin: 0px;
+    padding: 0px;
+  }
+  nav ul li {
+    line-height: 50px;
+    display: block;
+    list-style-type: none;
+    text-align: center;
+  }
+  nav ul li a{
+      color: var(--menu-hover-links);
+      font-size: 18px;
+      padding: 7px 20px;
+      font-weight: 500;
+      text-transform: uppercase;
+      transition: 0.3s;
+      border: 2px solid transparent;
+    }
+  nav a.activeLink:not(.logo), nav a:hover:not(.logo) {
+    border: 2px solid var(--menu-active-link);
+    opacity: .95;
+  }
+  .show-checkbtn, .hide-checkbtn{
+    transition: 0.4s;
+    cursor: pointer;
+    display: none;
+  }
+  #check{
+    position: absolute;
+    visibility: hidden;
+    z-index: -1111;
+  }
+/* MENU */
+
+
+
+
+
+
+
+
+#main {
+  padding: 0px;
+  margin: 0px;
+  width: 85%;
+  overflow: auto;
+  display: block;
+  float: left;
+  height: var(--auto-);
+}
+
+
+.container1 {
+  width: 800px;
+  margin: 50px auto;
+  border-radius: 5px;
+  background-color: var(--about-me);
+  padding: 0 20px 20px 20px;
+  /* display: flex; */
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+  .phMe{
+    width: 220px;
+    height: 230px;
+    padding: 20px 0 0 0;
+    float: left;
+  }
+  .Profile{
+    width: 200px;
+  }
+
+    .title{
+      display: block;
+      font-size: 40px;
+      margin: 0 0 5px 0;
+      padding: 11px 0 0 0;
+    }
+    .text{
+      text-align: justify;
+    }
+
+
+  .container {
+    width: 800px;
+    margin: 50px auto 200px;
+    border-radius: 5px;
+    background-color: var(--back-email);
+    padding: 20px;
+  }
+  .container h2{
+    margin: 5px 0 10px 0;
+  }
+  input[type=text], textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    margin-top: 6px;
+    margin-bottom: 16px;
+    resize: vertical;
+    font-family: 'Anonymous Pro', monospace;
+    }
+  textarea {
+    width: 100%;
+    height: 150px;
+  }
+  label{
+    color: var(--menu-background);
+  }
+  #sub{
+    margin: 0 auto;
+    padding: 8px 12px;
+    border-radius: 5px;
+    border: unset;
+    color: var(--logo);
+    background-color: var(--menu-active-link);
+  }
+
+
+
+
+/* FOOTER */
+#footer {
+  margin: 50px auto 20px auto;
+  padding: 10px;
+  max-width: 800px;
+  width: 100%;
+  border-radius: 5px;
+  color: var(--footer-links);
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  /* border-bottom: 1px solid grey; */
+  background-color: var(--back-email);
+  overflow-x: auto;
+}
+.footer-left {
+  float: left; 
+  height: 20px;
+  margin: auto 0 0 0; 
+  user-select: none;
+}
+  .footer-right img{
+    width: auto;
+    height: calc(65px * 2);
+    float: right;
+    display: block;
+    margin: 0;
+    padding: 0;
+    transition: 0.5s;
+  }
+
+.footer-right {
+  text-align: left;
+  margin: auto 0 0 0;
+}
+.footer-right a{
+  display: inline;
+  transition: 0.3s;
+}
+  .footer-right h3{
+    margin: 0 0 10px 0;
+    padding: 0;
+  }
+  .socials {
+    margin: 65px 10px 0 0;
+    float: left;
+  }
+  .footer-right .linkedin {
+    font-family: -apple-system,system-ui,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue","Fira Sans",Ubuntu,Oxygen,"Oxygen Sans",Cantarell,"Droid Sans","Apple Color Emoji","Segoe UI Emoji","Segoe UI Emoji","Segoe UI Symbol","Lucida Grande",Helvetica,Arial,sans-serif;
+  float: right;
+  }
+  .footer-right .facebook {
+    font-family: Segoe UI Historic, Segoe UI, Helvetica, Arial, sans-serif;
+    padding: 0 10px 0 20px;
+    float: right;
+  }
+  .footer-right .insta {
+    display: inline;
+    padding:  12px 0 0 15px;
+    cursor: pointer;
+    float: right;
+  }
+  .insta svg{    
+    width: 25px;
+    height: 25px;
+    fill: var(--footer-links);
+  }
+  .insta svg:hover{
+    fill: var(--footer-links-hover);
+  }
+
+  .footer-right a {
+    color: var(--footer-links);
+  }
+  .footer-right a:hover {
+    color: var(--footer-links-hover);
+  }
+
+/* FOOTER */
+
+
+
+
+
+
+
+
+/* tablet */
+@media (max-width: 952px){
+    nav{
+        float: none;
+        display: block;
+        padding: 0px 20px;
+        height: 80px;
+        width: 100%;
+    }
+    nav .logo{
+        margin: 0;
+        font-size: 30px;
+        line-height: 80px;
+        font-weight: bold;
+    }
+    nav ul{
+        float: right;
+    }
+    nav ul li{
+        display: inline-block;
+        line-height: 80px;
+        margin: 0px 5px;
+    }
+    nav ul li a{
+      font-size: 1rem;
+    }
+    /* menu */
+  
+    #main {
+      margin: 0px;
+      width: 100%;
+      height: auto;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* telefono */
+@media screen and (max-width: 658px){
+
+    nav{
+      background-color: var(--menu-background);
+    }
+    nav .menuIcon{
+      width: 35px;
+      height: 5px;
+      background-color: var(--menu-hmb);
+      margin: 6px 0px;
+      border-radius: 5px;
+    }
+    .show-checkbtn{margin: 20px 20px 0px 0px;}
+    .show-checkbtn, .hide-checkbtn{
+      display: block;
+      float: right;
+    }
+  
+    ul{
+        position: fixed;
+        z-index: 1;
+        width: 100%;
+        height: 100vh;
+        background: var(--menu-background);
+        background-color: var(--background);
+        top: 0px;
+        left: -100%;
+        text-align: center;
+        transition: all .5s;
+    }
+    nav ul li{
+      display: block;
+      margin: 50px 0;
+      line-height: 80px;
+    }
+    nav ul li a{
+      font-size: 1.5rem;
+    }
+  
+    .hide-checkbtn{
+      position: absolute;
+      top: 20px;
+      right: 40px;
+    }
+    .hide-checkbtn .menuIcon1{
+      width: 35px;
+      height: 5px;
+      background-color: var(--menu-hmb);
+      margin: 6px 0px;
+      border-radius: 5px;
+      transform: rotate(-45deg) translate(-8px, 8px);
+    }
+    .hide-checkbtn .menuIcon2{
+      width: 35px;
+      height: 5px;
+      background-color: var(--menu-hmb);
+      margin: 6px 0px;
+      border-radius: 5px;
+      opacity: 0;
+    }
+    .hide-checkbtn .menuIcon3{
+      width: 35px;
+      height: 5px;
+      background-color: var(--menu-hmb);
+      margin: 6px 0px;
+      border-radius: 5px;
+      transform: rotate(45deg) translate(-8px, -8px);
+    }
+    
+    #check:checked ~ ul{
+      left: 0;
+    }
+    .container1, .container, #footer{
+      width: 100%;
+    }
+
+  .container1, .container, #footer{
+    width: 100%;
+  }
+}
